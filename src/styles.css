@@ -455,6 +455,7 @@ body{font-size:17px}
 .orb-tag.tag-react{--badge-tint:rgba(82,214,235,.16);--badge-edge:rgba(82,214,235,.5);--badge-halo:rgba(82,214,235,.22)}
 .orb-tag.tag-ai{--badge-tint:rgba(175,129,255,.18);--badge-edge:rgba(175,129,255,.52);--badge-halo:rgba(175,129,255,.24)}
 .orb-tag.tag-java,.orb-tag.tag-vision,.orb-tag.tag-agents,.orb-tag.tag-systems,.orb-tag.tag-postgres,.orb-tag.tag-react,.orb-tag.tag-ai{background:linear-gradient(135deg,var(--badge-tint),rgba(8,14,13,.82) 82%)!important;border-color:var(--badge-edge)!important;box-shadow:0 0 17px var(--badge-halo),0 8px 24px rgba(0,0,0,.23),inset 0 1px rgba(255,255,255,.09)}
+.hero-visual>.profile-card,.hero-visual>.profile-caption{display:none!important}
 
 /* Nine real portfolio entries, each linking to its own readable project page. */
 .project-filter{display:flex;gap:clamp(16px,2.3vw,34px);align-items:center;flex-wrap:wrap;border-bottom:1px solid rgba(151,183,172,.17);padding:0 0 18px;margin:0 0 8px}
